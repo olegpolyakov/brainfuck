@@ -1,0 +1,14 @@
+{
+  "name": "bf",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "A Brainfuck interpreter written in TypeScript",
+  "main": "src/brainfuck.ts",
+  "scripts": {
+    "test": "tsx tests/brainfuck.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "tsx": "^4.19.0"
+  }
+}
